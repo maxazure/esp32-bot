@@ -9,6 +9,10 @@
 - 串口心跳日志正常运行（每5秒）
 - 详细硬件信息和烧录指南见 ESP_DEVICE.md
 
+## 重要规则：
+- 每次完成一个任务后，在对话结束之前，必须将当前遇到的问题、解决办法以及经验，都记录在 notes 目录下，并建立一个md文档。
+- 请阅读 notes 目录下的文档用来解决一些已知问题
+
 ## 参考项目
 /Users/maxazure/projects/esp32-xiaozhi/xiaozhi-esp32
 

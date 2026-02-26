@@ -1,9 +1,16 @@
 # Build artifacts
 /build/
+/build_make/
 CMakeCache.txt
 CMakeFiles/
 cmake_install.cmake
 *.cmake
+
+# ESP-IDF managed components (auto-downloaded by idf.py)
+/managed_components/
+
+# ESP-IDF dependency lock (auto-generated)
+/dependencies.lock
 
 # IDE and editor files
 .vscode/
@@ -13,13 +20,13 @@ cmake_install.cmake
 *~
 .DS_Store
 
-# VSCode settings
-.vscode/settings.json
-.vscode/tasks.json
-
 # ESP-IDF environment
 .espressif/
 .idf_env/
+
+# ESP-IDF sdkconfig (keep sdkconfig.defaults as the source of truth)
+/sdkconfig
+/sdkconfig.old
 
 # Python
 __pycache__/
@@ -31,6 +38,9 @@ venv/
 # Build and dist
 dist/
 *.o
+*.bin
+*.elf
+*.map
 
 # Temporary files
 *.tmp
