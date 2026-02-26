@@ -1,0 +1,38 @@
+# Build artifacts
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+*.cmake
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# VSCode settings
+.vscode/settings.json
+.vscode/tasks.json
+
+# ESP-IDF environment
+.espressif/
+.idf_env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+
+# Build and dist
+dist/
+*.o
+
+# Temporary files
+*.tmp
+*.log
+*.bak
